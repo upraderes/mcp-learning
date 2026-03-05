@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "mon-assistant": {
+      "command": "/PATH/TO/UV/EXECUTABLE/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/PATH/TO/YOUR/MCP-SERVER/mcp-learning/mon-serveur-mcp",
+        "run",
+        "main.py"
+      ]
+    }
+  },
+  "preferences": {
+    "sidebarMode": "chat",
+    "coworkScheduledTasksEnabled": false
+  }
+}
